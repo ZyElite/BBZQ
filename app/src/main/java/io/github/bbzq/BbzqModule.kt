@@ -4,7 +4,7 @@ import android.app.Application
 import android.content.Context
 import android.util.Log
 import io.github.bbzq.feats.RoamingRuntime
-import io.github.bbzq.utils.ReflectionUtils
+import io.github.bbzq.feats.safeInvoke
 import io.github.libxposed.api.XposedInterface
 import io.github.libxposed.api.XposedModule
 import io.github.libxposed.api.XposedModuleInterface.ModuleLoadedParam
@@ -125,7 +125,7 @@ class BbzqModule : XposedModule() {
 
     private fun resolveCurrentApplication(): Application? {
         return runCatching {
-            ReflectionUtils.safeInvoke(currentApplicationMethod, null) as? Application
+            currentApplicationMethod.safeInvoke(null) as? Application
         }.getOrNull()
     }
 
@@ -138,12 +138,13 @@ class BbzqModule : XposedModule() {
         private val TARGET_PACKAGES = setOf(
             "tv.danmaku.bili",
             "com.bilibili.app.blue",
+            "com.bilibili.app.in",
             "top.nkbe.npatch",
             "com.wo.voice2",
             "org.readera",
         )
 
-        private val currentApplicationMethod: java.lang.reflect.Method by lazy(LazyThreadSafetyMode.NONE) {
+        private val currentApplicationMethod: java.lang.reflect.Method by lazy(LazyThreadSafetyMode.PUBLICATION) {
             Class.forName("android.app.ActivityThread")
                 .getDeclaredMethod("currentApplication")
                 .apply { isAccessible = true }

@@ -3,23 +3,10 @@
     <string name="app_name">BBZQ</string>
     <string name="settings_title">BBZQ 設定</string>
     <string name="xposed_description">基於 Modern API 的 BBZQ 模組，提供空降助手、功能增強與元件淨化等功能。</string>
-    <string name="intro_module_title">模組資訊</string>
-    <string name="intro_module_body">目前版本：BBZQ %1$s</string>
-    <string name="intro_desc_title">模組介紹</string>
     <string name="intro_desc_body">面向嗶哩嗶哩用戶端的輕量級 Xposed 模組，提供空降助手、功能增強及元件淨化等常用功能。</string>
-    <string name="intro_launcher_title">桌面入口說明</string>
-    <string name="intro_launcher_body">桌面圖示僅用於展示模組介紹，實際功能開關仍在應用程式內的設定頁調整。</string>
+    <string name="intro_launcher_title">使用說明</string>
     <string name="section_about">關於</string>
     <string name="section_video_cdn">影片 CDN</string>
-    <string name="entry_title">進階設定</string>
-    <string name="entry_summary">BBZQ 模組設定</string>
-    <string name="account_tools_section_title">帳號工具</string>
-    <string name="general_features_section_title">通用功能</string>
-    <string name="story_filter_section_title">直式影片淨化</string>
-    <string name="default_enabled_hint">預設：開啟</string>
-    <string name="default_disabled_hint">預設：關閉</string>
-    <string name="skip_splash_ad_title">跳過開屏廣告</string>
-    <string name="skip_splash_ad_summary">移除啟動時的開屏廣告，加快進入速度。</string>
     <string name="unlock_video_features_title">無限試用會員畫質</string>
     <string name="unlock_video_features_summary">解鎖部分試看限制與會員畫質。\n注意：請勿在試用次數耗盡後使用。</string>
     <string name="unlock_video_features_ui_title">無限試用介面同步</string>
@@ -39,10 +26,8 @@
     <string name="quality_first_use_hint">首次使用須在播放器內手動調整一次畫質，重啟後生效。</string>
     <string name="video_download_title">影片下載</string>
     <string name="video_download_summary">在影片簡介中提供下載入口，支援解鎖最高 8K 等畫質並自動合併匯出為 MP4。</string>
-    <string name="auto_like_video_detail_title">影片詳情頁自動按讚</string>
-    <string name="auto_like_video_detail_summary">進入影片詳情頁時自動按讚。</string>
-    <string name="fix_live_quality_url_title">直播畫質 URL 修復</string>
-    <string name="fix_live_quality_url_summary">嘗試修復部分版本直播畫質切換失敗或 URL 錯誤的問題。</string>
+    <string name="ai_video_summary_title">AI 影片總結</string>
+    <string name="ai_video_summary_summary">需先開啟「影片下載」（啟用影片數據介面）。在影片數據彈窗內新增「AI 影片總結」入口，透過官方介面拉取摘要與分段大綱。</string>
     <string name="skip_mini_game_reward_ad_title">跳過小遊戲獎勵廣告</string>
     <string name="skip_mini_game_reward_ad_summary">小遊戲內的獎勵廣告直接完成並領取獎勵。</string>
     <string name="custom_download_thread_title">自訂下載執行緒</string>
@@ -59,16 +44,10 @@
     <string name="remove_live_room_blur_mask_summary">移除部分分區（如我的世界、PUBG）直播間在用戶端本機產生的畫面遮罩。</string>
     <string name="disable_live_room_vertical_swipe_title">禁止上下滑動切換直播間</string>
     <string name="disable_live_room_vertical_swipe_summary">停用直播間內上下滑動切換到其他直播間的手勢，避免誤觸。</string>
-    <string name="disable_long_press_copy_title">移除長按複製</string>
-    <string name="disable_long_press_copy_summary">停用評論、動態及簡介的長按直接複製行為，避免誤觸。</string>
-    <string name="enhance_long_press_copy_title">長按自由複製</string>
-    <string name="enhance_long_press_copy_summary">需先開啟「移除長按複製」。涵蓋評論、動態及簡介，提供更靈活的文字選取視窗。</string>
-    <string name="purify_share_title">分享淨化</string>
-    <string name="purify_share_summary">移除分享連結中的追蹤參數，保留分頁與評論定位等必要資訊。</string>
     <string name="full_number_format_title">完整數字顯示</string>
     <string name="full_number_format_summary">在「我的」和空間頁顯示完整的播放與統計數字，不使用單位縮寫。</string>
-    <string name="unlock_comment_gif_title">評論區 GIF 解鎖</string>
-    <string name="unlock_comment_gif_summary">恢復評論區 GIF 縮圖播放，並移除圖片右上角的大會員專屬角標。</string>
+    <string name="space_fix_title">修復已註銷用戶主頁</string>
+    <string name="space_fix_summary">開啟已註銷、被封禁或被封鎖帳號的空間頁時，使用公開介面補全頁面，使其可以正常顯示。</string>
     <string name="story_video_default_launch_title">啟動進入直式影片</string>
     <string name="story_video_default_launch_summary">開啟嗶哩嗶哩時自動進入直式影片串流。</string>
     <string name="story_video_as_detail_title">直式影片進入詳情頁</string>
@@ -81,11 +60,6 @@
     <string name="story_video_keep_danmaku_on_comment_summary">開啟直式影片評論區時不暫時隱藏影片彈幕。</string>
     <string name="story_video_component_alpha_title">控制項透明度</string>
     <string name="story_video_component_alpha_summary">目前值：%1$d%%。調整影片資訊、右側互動和頂部控制項的透明度。</string>
-    <string name="purify_story_video_ad_blocked_count">累計攔截：%1$d</string>
-    <string name="copy_access_key_title">複製 AccessKey</string>
-    <string name="copy_access_key_summary">取得並複製目前登入帳號的 AccessKey。</string>
-    <string name="copy_access_key_not_found">未取得 AccessKey，請確認已登入並觸發過帳號相關請求。</string>
-    <string name="copy_access_key_success">AccessKey 已複製到剪貼簿。</string>
     <string name="section_skip_video_ad">空降助手</string>
     <string name="section_thanks">鳴謝</string>
     <string name="section_category_filter">分類過濾</string>
@@ -122,7 +96,6 @@
     <string name="section_home_recommend_purify">首頁推薦</string>
     <string name="section_ui_customize">外觀</string>
     <string name="section_dynamic_page">動態頁</string>
-    <string name="section_playback_purify">播放頁</string>
     <string name="section_comment_purify">評論區</string>
     <string name="section_mine_customize">我的頁</string>
     <string name="section_story_purify">直式影片</string>
@@ -142,6 +115,8 @@
     <string name="startup_block_teenagers_summary">偵測並自動關閉青少年模式提醒彈窗。</string>
     <string name="block_update_title">禁止 App 檢查更新</string>
     <string name="block_update_summary">攔截應用程式內的更新檢查，避免彈出版本更新提示。</string>
+    <string name="block_p2p_title">阻止 P2P / PCDN</string>
+    <string name="block_p2p_summary">禁止用戶端把本機作為 P2P / PCDN 節點參與點播與直播的資料分發，避免佔用上行頻寬。重啟嗶哩嗶哩後生效。</string>
     <string name="home_recommend_title_keyword_title">標題關鍵字屏蔽</string>
     <string name="home_recommend_title_keyword_empty_summary">尚未設定關鍵字。開啟首頁卡片過濾後，標題包含關鍵字的推薦會被過濾。</string>
     <string name="home_recommend_title_keyword_enabled_summary">已設定 %1$d 個關鍵字：%2$s</string>
@@ -213,6 +188,8 @@
     <string name="sea_unlock_section_cdn">番劇 CDN</string>
     <string name="sea_cdn_info_title">依地區指定 CDN</string>
     <string name="sea_cdn_info_summary">解鎖番劇的取流位址在你的網路下可能較慢。為對應地區指定一個 CDN 網域後，會替換該地區番劇主位址的網域；留空則跟隨一般影片 CDN 設定。</string>
+    <string name="sea_cdn_auto_title">自動測速選擇 CDN 線路</string>
+    <string name="sea_cdn_auto_summary">播放解鎖番劇時，實測各 CDN 線路（伺服器下發的位址與可互換的 UPOS 鏡像）下載速度並選用最快的一條。首次需同步測速，可能延遲起播約 2 秒；之後依歷史結果選擇並在背景重測。會額外消耗少量流量。已手動指定地區 CDN 的以手動為準。</string>
     <string name="sea_cdn_title_format">%1$s番劇 CDN</string>
     <string name="sea_cdn_follow_summary">跟隨一般影片 CDN 設定</string>
     <string name="sea_cdn_hint">例如 cdn.example.com</string>
@@ -281,6 +258,10 @@
     <string name="split_screen_fullscreen_summary">解除分割畫面模式下，點擊全螢幕按鈕提示「暫不支援全螢幕播放」的限制。</string>
     <string name="disable_background_play_title">強制關閉背景聽影片</string>
     <string name="disable_background_play_summary">無論雲端同步或其他入口如何設定，鎖定螢幕或切到背景後都不再繼續播放聲音。</string>
+    <string name="allow_mini_play_title">強制解鎖小窗播放</string>
+    <string name="allow_mini_play_summary">忽略部分影片或版權方對小窗（PiP）播放的限制，強制允許開啟小窗。</string>
+    <string name="play_arc_conf_title">解鎖播放器功能權限</string>
+    <string name="play_arc_conf_summary">覆寫播放器下發的 PlayArcConf 限制，強制解鎖投屏、背景播放、小窗與聽影片按鈕權限。</string>
     <string name="playback_fix_media_session_card_summary">修復背景聽影片時封面變成模糊純色、媒體卡片從系統媒體中心消失的問題。</string>
     <string name="about_version_title">版本</string>
     <string name="about_update_title">更新</string>
@@ -304,7 +285,6 @@
     <string name="about_accept_prerelease_title">接收測試版更新</string>
     <string name="about_accept_prerelease_summary">開啟後檢查更新將包含預發布（pre-release）版本。</string>
     <string name="check_update_dialog_confirm">前往下載</string>
-    <string name="hook_update_available_toast">BBZQ 發現新版本 %1$s，請前往模組設定下載。</string>
     <string name="about_export_config_title">匯出設定</string>
     <string name="about_export_config_summary">以 ZIP 打包匯出功能開關與手動設定，不包含資料或帳號內容。</string>
     <string name="about_import_config_title">匯入設定</string>
@@ -312,14 +292,12 @@
     <string name="about_hide_desktop_icon_title">隱藏桌面圖示</string>
     <string name="about_hide_desktop_icon_summary">隱藏後可在嗶哩嗶哩的「設定 → 進階設定」中開啟。需先在 LSPosed 中關閉「強制顯示桌面圖示」。</string>
     <string name="about_hidden_features_title">隱藏功能</string>
-    <string name="about_hidden_features_summary">%1$s 隱藏功能已顯示。</string>
     <string name="about_skip_video_ad_switch_title">空降助手功能開關</string>
     <string name="about_skip_video_ad_switch_summary">進入空降助手的主開關與基礎說明頁。</string>
     <string name="about_skip_video_ad_category_title">空降助手分類設定</string>
     <string name="about_skip_video_ad_category_summary">進入 SponsorBlock 分類選擇頁。</string>
     <string name="about_access_key_title">取得 AccessKey</string>
     <string name="about_access_key_summary">點擊嘗試取得目前登入帳號的 AccessKey。</string>
-    <string name="hidden_features_entry_title">隱藏功能入口</string>
     <string name="symbol_cache_refresh_title">清除快取並重新掃描</string>
     <string name="symbol_cache_refresh_no_status">暫無掃描結果。請先啟動嗶哩嗶哩，或點擊此項重新掃描。</string>
     <string name="symbol_cache_refresh_no_report">暫無掃描報告。</string>
@@ -329,6 +307,7 @@
     <string name="symbol_cache_refresh_confirm">清除並重掃</string>
     <string name="symbol_cache_refresh_running_toast">正在重新掃描</string>
     <string name="symbol_cache_refresh_submitted_toast">等待重啟</string>
+    <string name="symbol_cache_updated_restart_toast">BBZQ 符號快取已更新，重啟嗶哩嗶哩後完整生效</string>
     <string name="symbol_cache_refresh_launch_host_failed_toast">無法開啟 B 站，請手動返回後等待重掃完成</string>
     <string name="version_hidden_entry_toast">已顯示隱藏入口</string>
     <string name="settings_done">完成</string>
@@ -348,6 +327,13 @@
     <string name="access_key_title">目前 AccessKey</string>
     <string name="access_key_copy_button">複製</string>
     <string name="access_key_copied_toast">已複製到剪貼簿</string>
+    <string name="access_key_manual_button">手動填寫</string>
+    <string name="access_key_manual_title">手動填寫 AccessKey</string>
+    <string name="access_key_manual_hint">請輸入 32 位十六進位 AccessKey</string>
+    <string name="access_key_saved_toast">AccessKey 已儲存</string>
+    <string name="access_key_cleared_toast">已清除手動 AccessKey</string>
+    <string name="access_key_invalid_toast">格式無效：須為 32 位十六進位字元</string>
+    <string name="access_key_clear_button">清除</string>
     <string name="runtime_environment_ok">確定</string>
     <string name="open_url_failed_toast">無法開啟連結</string>
     <string name="skip_mode_dialog_title">%1$s - 跳過</string>
@@ -357,7 +343,9 @@
     <string name="dialog_save">儲存</string>
     <string name="list_separator">、</string>
     <string name="free_copy_title">自由複製</string>
-    <string name="free_copy_original_button">複製選取內容</string>
+    <string name="free_copy_confirm_button">複製</string>
+    <string name="free_copy_copied_toast">已複製</string>
+    <string name="free_copy_char_count">%1$d 字</string>
     <string name="comment_disable_title">完全隱藏評論區</string>
     <string name="comment_disable_summary">從影片詳情頁移除評論區分頁。</string>
     <string name="comment_no_quick_reply_title">阻止點擊快速回覆</string>
@@ -374,6 +362,8 @@
     <string name="comment_no_qoe_summary">屏蔽評論區體驗回饋和問卷彈窗。</string>
     <string name="comment_no_operation_title">移除評論區營運推廣</string>
     <string name="comment_no_operation_summary">隱藏評論區頂部的營運活動和推廣橫幅。</string>
+    <string name="unlock_comment_gif_title">評論區 GIF 解鎖</string>
+    <string name="unlock_comment_gif_summary">讓評論圖片的 GIF 縮圖直接播放，並移除圖片右上角的大會員專屬角標。</string>
     <string name="comment_no_hotspot_title">移除評論區熱點討論</string>
     <string name="comment_no_hotspot_summary">隱藏評論區中穿插的熱點討論卡片。</string>
     <string name="comment_keyword_filter_title">依關鍵字屏蔽評論</string>
@@ -392,10 +382,15 @@
     <string name="mine_remove_vip_summary">移除「我的」頁面中的大會員卡片展示。</string>
     <string name="mine_keep_vip_space_title">保留大會員佔位空間</string>
     <string name="mine_keep_vip_space_summary">隱藏大會員入口時保留其佔位空間，避免頁面跳動。</string>
+    <string name="auto_claim_vip_exp_title">自動領取大會員經驗</string>
+    <string name="auto_claim_vip_exp_summary">啟動嗶哩嗶哩時每天自動請求領取一次大會員每日成長經驗。</string>
+    <string name="auto_claim_vip_exp_toast">已自動領取今日大會員經驗</string>
     <string name="mine_component_hide_title">自訂隱藏我的頁元件</string>
     <string name="mine_component_hide_summary">開啟「我的」頁後，可依項目選擇要隱藏的服務入口。</string>
     <string name="mine_component_title">我的頁元件</string>
     <string name="mine_component_unavailable_summary">暫無元件資料。請先開啟一次嗶哩嗶哩「我的」頁，再回來設定。</string>
+    <string name="mine_component_whitelist_title">白名單模式</string>
+    <string name="mine_component_whitelist_summary">只保留下方勾選的元件，嗶哩嗶哩熱更新新增的元件會自動隱藏。</string>
     <string name="mine_component_info_summary">勾選代表保留元件，取消勾選後將隱藏對應入口。</string>
     <string name="mine_component_picker_title">選擇要隱藏的元件</string>
     <string name="mine_component_picker_summary">已隱藏 %1$d / %2$d 項</string>
@@ -407,6 +402,9 @@
     <string name="dynamic_remove_city_tab_summary">隱藏動態頁裡的同城入口。</string>
     <string name="dynamic_remove_school_tab_title">移除校園標籤</string>
     <string name="dynamic_remove_school_tab_summary">隱藏動態頁裡的校園入口。</string>
+    <string name="dynamic_force_old_tab_title">強制舊版標籤列</string>
+    <string name="dynamic_force_old_tab_summary">動態頁標籤列強制恢復為舊版頂欄樣式；需要重新啟動嗶哩嗶哩後生效。</string>
+    <string name="dynamic_old_video_tab_title">影片</string>
     <string name="playback_transparent_status_bar_title">透明播放器狀態列</string>
     <string name="playback_transparent_status_bar_summary">影片詳情頁延伸到狀態列並將其設為透明；部分系統仍會顯示狀態列圖示。</string>
     <string name="playback_portrait_control_title">隱藏播放器直式按鈕</string>
@@ -435,7 +433,6 @@
     <string name="cdn_audio_independent_summary">直接採用備用 URL，可解決部分影片無聲的問題</string>
     <string name="custom_cdn_host_dialog_title">選擇 CDN 節點</string>
     <string name="custom_cdn_host_custom">輸入自訂 Host</string>
-    <string name="custom_cdn_host_input_message">可輸入網域（可選連接埠）；無須包含路徑或查詢參數。</string>
     <string name="custom_cdn_host_invalid">請輸入有效的 CDN Host。</string>
     <string name="custom_cdn_speed_test_title">CDN 節點測速</string>
     <string name="custom_cdn_speed_test_summary">測試各 UPOS 伺服器的連線延遲與下載速度，選出最佳節點。</string>
@@ -448,18 +445,12 @@
     <string name="cdn_speed_test_mode_sequential">序列</string>
     <string name="cdn_speed_test_mode_parallel_hint">全部 CDN 同時開始；忽略冷卻時間</string>
     <string name="cdn_speed_test_mode_sequential_hint">依序逐一測速，間隔冷卻時間</string>
-    <string name="cdn_speed_test_unit_mib">MiB</string>
-    <string name="cdn_speed_test_unit_sec">秒</string>
     <string name="cdn_speed_test_start">開始測速</string>
     <string name="cdn_speed_test_dialog_title">CDN 節點測速</string>
     <string name="cdn_speed_testing">正在測速中…</string>
     <string name="cdn_speed_test_complete">測速完成</string>
     <string name="cdn_speed_test_applied">已啟用 CDN 節點：%1$s</string>
     <string name="cdn_speed_test_ping">%1$d ms</string>
-    <string name="cdn_speed_test_speed">%1$s KB/s</string>
-    <string name="cdn_speed_test_speed_mb">%1$.2f MB/s</string>
-    <string name="cdn_speed_test_timeout">逾時</string>
-    <string name="cdn_speed_test_unavailable">無法使用</string>
     <string name="cdn_speed_test_close">關閉</string>
     <string name="cdn_speed_test_retest">設定並測速</string>
     <string name="cdn_speed_test_apply_chain">套用為 CDN 鏈（Top 3）</string>
@@ -474,6 +465,9 @@
     <string name="custom_theme_summary">在嗶哩嗶哩主題列表中加入自訂主色的主題；修改後重新進入主題頁即可生效。</string>
     <string name="custom_theme_color_title">自製主題顏色</string>
     <string name="custom_theme_color_summary">目前顏色：%1$s</string>
+    <string name="custom_theme_color_follow_system">已跟隨系統取色，手動顏色不生效</string>
+    <string name="custom_theme_monet_title">跟隨系統取色（莫奈）</string>
+    <string name="custom_theme_monet_summary">以系統桌布取色（Android 12+）作為自製主題主色。開啟後手動顏色不生效；更換桌布後需重啟嗶哩嗶哩。</string>
     <string name="custom_theme_color_dialog_title">自製主題顏色</string>
     <string name="custom_theme_color_dialog_message">請輸入 6 位十六進位顏色，例如 FB7299。</string>
     <string name="custom_theme_color_invalid">請輸入有效的 6 位十六進位顏色。</string>
@@ -484,13 +478,13 @@
     <string name="custom_skin_config_empty">尚未匯入設定</string>
     <string name="custom_skin_config_loaded">已匯入：%1$s</string>
     <string name="custom_skin_config_invalid">設定必須是包含 package_url 的有效主題 JSON。</string>
-    <string name="custom_skin_config_copy">複製</string>
-    <string name="custom_skin_config_copied">主題設定已複製</string>
     <string name="custom_skin_config_import_file">從檔案匯入</string>
     <string name="custom_font_scale_title">自訂字體大小</string>
     <string name="custom_font_scale_summary">調整應用程式內頁面文字縮放比例，適應不同螢幕與閱讀習慣；重新啟動應用程式後生效。</string>
     <string name="custom_font_scale_value_title">字體縮放比例</string>
     <string name="custom_font_scale_value_summary">目前比例：%1$d%%</string>
+    <string name="dialog_blur_background_title">彈窗毛玻璃背景</string>
+    <string name="dialog_blur_background_summary">在支援跨視窗模糊的 Android 12+ 裝置上，為彈窗背景開啟即時高斯模糊。</string>
     <string name="custom_skin_config_imported">自製主題設定已匯入，重啟 B 站後套用。</string>
     <string name="video_detail_relate_custom_filter_title">下方推薦過濾</string>
     <string name="video_detail_relate_custom_filter_summary">依類型和標題關鍵字，屏蔽播放頁下方資訊流中的卡片。</string>
@@ -498,7 +492,6 @@
     <string name="video_detail_relate_title_keyword_empty_summary">尚未設定關鍵字。點擊新增後可依影片標題過濾推薦內容。</string>
     <string name="video_detail_relate_title_keyword_enabled_summary">已設定 %1$d 個關鍵字：%2$s</string>
     <string name="video_detail_relate_title_keyword_dialog_title">推薦標題關鍵字屏蔽</string>
-    <string name="video_detail_relate_title_keyword_dialog_message">輸入要屏蔽的推薦標題關鍵字。多個關鍵字之間可以用換行或半形逗號分隔。</string>
     <string name="video_detail_relate_custom_filter_item_title">下方推薦分類屏蔽</string>
     <string name="video_detail_relate_custom_filter_info_summary">勾選代表屏蔽該類型卡片。前往播放頁重新整理後，將在此顯示發現的卡片類型。</string>
     <string name="video_detail_relate_unavailable_summary">暫無卡片分類資料。開啟開關並進入一次影片播放詳情頁後，將在此顯示發現的卡片類型。</string>
@@ -544,14 +537,16 @@
     <string name="component_pool_custom_summary">開啟後在下方逐項勾選要攔截的資源池，勾選即生效。</string>
     <string name="component_pool_list_title">已發現的資源池</string>
     <string name="component_pool_unavailable_summary">暫無資源池資料。清單由嗶哩嗶哩依需求分批下發，需正常使用一段時間後逐步收集。</string>
-    <string name="framework_gate_title">目前環境不受支援</string>
-    <string name="framework_gate_blocked_message">嗶哩增強僅支援在 LSPosed、NPatch、Vector 環境下使用，目前環境不在支援範圍內。</string>
     <string name="framework_gate_root_title">需要 Root 權限</string>
-    <string name="framework_gate_root_message">LSPosed 環境需授予嗶哩增強 Root 權限後才能使用，請在授權管理（Magisk / KernelSU / APatch）中允許。</string>
+    <string name="framework_gate_root_message">LSPosed 環境需授予 BBZQ Root 權限後才能使用，請在授權管理（Magisk / KernelSU / APatch）中允許。</string>
+    <string name="framework_gate_root_guide_message">LSPosed 環境下，BBZQ 需要 Root 權限。點擊「繼續」後，請在授權管理（Magisk / KernelSU / APatch）彈出的請求中選擇允許；若沒有彈出請求，請確認 BBZQ 未被加入排除清單。</string>
+    <string name="framework_gate_continue">繼續</string>
     <string name="framework_gate_retry">重試</string>
     <string name="framework_gate_exit">離開</string>
     <string name="component_pool_item_format">%1$s（%2$d 個模組）</string>
     <string name="home_status_connected">已連線嗶哩嗶哩 %1$s</string>
+    <string name="home_status_stale">上次連線嗶哩嗶哩 %1$s（目前安裝 %2$s）</string>
+    <string name="settings_standalone_category_hint">請在嗶哩嗶哩內開啟 BBZQ 設定後再編輯此分類</string>
     <string name="home_status_disconnected">尚未連線嗶哩嗶哩</string>
     <string name="home_status_disconnected_hint">請在嗶哩嗶哩的「設定 → 進階設定」中進入 BBZQ</string>
     <string name="home_status_account">UID %1$s</string>
@@ -582,7 +577,7 @@
     <string name="category_comment_title">評論區</string>
     <string name="category_comment_summary">關鍵字 · 用戶等級 · 投票 · 關注按鈕</string>
     <string name="category_dynamic_title">動態</string>
-    <string name="category_dynamic_summary">首選影片標籤 · 同城／校園標籤</string>
+    <string name="category_dynamic_summary">首選影片標籤 · 同城／校園 · 關鍵字屏蔽</string>
     <string name="category_mine_title">我的頁</string>
     <string name="category_mine_summary">大會員入口 · 元件隱藏 · 完整數字</string>
     <string name="section_search">搜尋</string>
@@ -598,9 +593,49 @@
     <string name="badge_unfinished">未完成</string>
     <string name="badge_experimental">實驗</string>
     <string name="settings_language_title">介面語言</string>
-    <string name="settings_language_summary">選擇模組介面的顯示語言</string>
     <string name="settings_language_auto">跟隨系統</string>
     <string name="settings_language_zh_cn">簡體中文</string>
     <string name="settings_language_zh_tw">正體中文</string>
     <string name="settings_language_en">English</string>
+
+    <!-- 動態頁關鍵字屏蔽 -->
+    <string name="dynamic_keyword_filter_title">依關鍵字屏蔽動態</string>
+    <string name="dynamic_keyword_filter_summary">在動態「綜合」「影片」及個人動態流中隱藏包含指定關鍵字的動態（不區分大小寫，涵蓋內文、轉發、標題、作者與商品卡片）。</string>
+    <string name="dynamic_keyword_title">動態屏蔽關鍵字</string>
+    <string name="dynamic_keyword_empty_summary">尚未設定關鍵字。點擊新增，多筆關鍵字支援換行或逗號分隔。</string>
+    <string name="dynamic_keyword_summary">已設定 %1$d 個關鍵字：%2$s</string>
+    <string name="dynamic_keyword_hint">每行一個關鍵字，或使用逗號／頓號／分號分隔</string>
+    <string name="dynamic_keyword_dialog_title">編輯動態屏蔽關鍵字</string>
+
+    <!-- 設定介面互動與狀態增強 -->
+    <string name="settings_search_filter_all">全部</string>
+    <string name="settings_search_filter_enabled">僅看已開啟 (%1$d)</string>
+    <string name="settings_search_enabled_empty">目前沒有已開啟的相符功能</string>
+    <string name="settings_search_enabled_badge">已開啟</string>
+    <string name="home_status_enabled_chip">已開啟 %1$d 項</string>
+    <string name="home_status_symbol_ok">符號正常</string>
+    <string name="home_status_symbol_issue">符號異常</string>
+    <string name="home_status_symbol_pending">等待掃描</string>
+    <string name="home_category_enabled_count">%1$d</string>
+
+    <!-- 獨立啟動頁（IntroActivity） -->
+    <string name="intro_hero_subtitle">嗶哩嗶哩功能增強與淨化 Xposed 模組</string>
+    <string name="intro_open_bilibili">開啟嗶哩嗶哩</string>
+    <string name="intro_open_bilibili_failed">找不到已安裝的嗶哩嗶哩用戶端</string>
+    <string name="intro_check_update">檢查更新</string>
+    <string name="intro_open_settings">關於與桌面圖示</string>
+    <string name="intro_open_settings_summary">版本資訊、隱藏桌面圖示與執行環境</string>
+    <string name="intro_guide_hint">完整設定入口：開啟嗶哩嗶哩 → 我的 → 設定 → 進階設定，或長按首頁左上角頭像。</string>
+    <string name="intro_section_extras">附加模組</string>
+    <string name="intro_section_links">關於與更新管道</string>
+    <string name="intro_womic_title">WO Mic 解鎖</string>
+    <string name="intro_womic_summary">解鎖訂閱與進階音量、攔截廣告，並提供已適配版本說明</string>
+    <string name="intro_readera_title">ReadEra 解鎖</string>
+    <string name="intro_readera_summary">解除背景與熄屏朗讀限制，移除付費提示</string>
+    <string name="intro_repo_summary">官方發布倉庫：HSSkyBoy/BBZQ（後續更新統一由此倉庫發布）</string>
+    <string name="intro_repo_notice">官方倉庫已統一至 HSSkyBoy/BBZQ，內建檢查更新與正式版皆於此發布。</string>
+
+    <!-- 風控採集偽裝 -->
+    <string name="risk_control_spoof_title">風控採集良民偽裝</string>
+    <string name="risk_control_spoof_summary">偽造 com.bilibili.gripper.riskcontrol.RiskCollect 的 36 項裝置風險檢測（Root / Xposed / Frida / 代理 / VPN / 模擬器等）與風險應用掃描結果，並保留合法 BUVID 校驗碼上報為正常裝置。</string>
 </resources>

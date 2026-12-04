@@ -5,31 +5,18 @@
     <string name="xposed_description">基于 Modern API 的 BBZQ 模块，提供空降助手、功能增强与组件净化等功能。</string>
 
     <!-- 介紹頁 -->
-    <string name="intro_module_title">模块信息</string>
-    <string name="intro_module_body">当前版本：BBZQ %1$s</string>
-    <string name="intro_desc_title">模块介绍</string>
     <string name="intro_desc_body">面向哔哩哔哩客户端的轻量级 Xposed 模块，提供空降助手、功能增强及组件净化等常用功能。</string>
-    <string name="intro_launcher_title">桌面入口说明</string>
-    <string name="intro_launcher_body">桌面图标仅用于展示模块介绍，实际功能开关仍在应用内设置页中调整。</string>
+    <string name="intro_launcher_title">使用说明</string>
     <string name="section_about">关于</string>
     <string name="section_video_cdn">视频 CDN</string>
 
     <!-- 設定入口 -->
-    <string name="entry_title">高级设置</string>
-    <string name="entry_summary">BBZQ 模块配置</string>
 
     <!-- 分组標題 -->
-    <string name="account_tools_section_title">账号工具</string>
-    <string name="general_features_section_title">通用功能</string>
-    <string name="story_filter_section_title">竖屏视频净化</string>
 
     <!-- 通用提示 -->
-    <string name="default_enabled_hint">默认：开启</string>
-    <string name="default_disabled_hint">默认：关闭</string>
 
     <!-- 通用功能 -->
-    <string name="skip_splash_ad_title">跳过开屏广告</string>
-    <string name="skip_splash_ad_summary">移除启动时的开屏广告，加快进入速度。</string>
     <string name="unlock_video_features_title">无限试用会员画质</string>
     <string name="unlock_video_features_summary">解锁部分试看限制与会员画质。\n注意：请勿在试用次数耗尽后使用。</string>
     <string name="unlock_video_features_ui_title">无限试用界面同步</string>
@@ -39,7 +26,7 @@
     <string name="avoid_hdr_dolby_title">避免 HDR / 杜比视界</string>
     <string name="avoid_hdr_dolby_summary">需先开启“解锁最高码率”。跳过 HDR 与杜比视界档位，改选同级最高的 SDR 画质（适合非 HDR 屏幕），8K 不受影响。</string>
     <string name="fake_wifi_title">伪装 Wi-Fi</string>
-    <string name="fake_wifi_summary">强制解除移动数据/蜂窝流量限制，防止在非 Wi-Fi 环境下高码率与 4K 画质自动回退到 1080P。</string>
+    <string name="fake_wifi_summary">强制解除移动数据/蜂窝流量限制，防止在非 Wi-Fi 环境下高码率与 4K 画质自动回退到 1080P。注意：运营商可能不再把这类流量识别为定向免流，导致消耗通用流量。</string>
     <string name="half_screen_quality_title">视频半屏清晰度</string>
     <string name="half_screen_quality_summary">设置视频半屏播放时的清晰度（当前：%1$s）。若选择非默认档位将拦截半屏低画质预加载并强制锁定清晰度。</string>
     <string name="half_screen_quality_dialog_title">选择视频半屏清晰度</string>
@@ -49,10 +36,8 @@
     <string name="quality_first_use_hint">首次使用须在播放器内手动调节一次清晰度后重启生效。</string>
     <string name="video_download_title">视频下载</string>
     <string name="video_download_summary">在视频简介中提供下载入口，支持解锁最高 8K 等画质并自动合并导出为 MP4。</string>
-    <string name="auto_like_video_detail_title">视频详情页自动点赞</string>
-    <string name="auto_like_video_detail_summary">进入视频详情页时自动触发点赞。</string>
-    <string name="fix_live_quality_url_title">直播画质 URL 修复</string>
-    <string name="fix_live_quality_url_summary">尝试修复部分版本直播画质切换失败或 URL 错误问题。</string>
+    <string name="ai_video_summary_title">AI 视频总结</string>
+    <string name="ai_video_summary_summary">需先开启“视频下载”（启用视频数据界面）。在视频数据弹窗内新增“AI 视频总结”入口，通过官方接口拉取摘要与分段大纲。</string>
     <string name="skip_mini_game_reward_ad_title">跳过小游戏激励广告</string>
     <string name="skip_mini_game_reward_ad_summary">小游戏内的激励广告直接完成并领取奖励。</string>
     <string name="custom_download_thread_title">自定义下载线程</string>
@@ -69,16 +54,10 @@
     <string name="remove_live_room_blur_mask_summary">移除部分分区（如我的世界、PUBG）直播间在客户端本地生成的画面遮罩。</string>
     <string name="disable_live_room_vertical_swipe_title">禁止上下滑动切换直播间</string>
     <string name="disable_live_room_vertical_swipe_summary">禁用直播间内上下滑动切换到其他直播间的手势，避免误触。</string>
-    <string name="disable_long_press_copy_title">去除长按复制</string>
-    <string name="disable_long_press_copy_summary">禁用评论、动态及简介的长按直接复制行为，防止误触。</string>
-    <string name="enhance_long_press_copy_title">长按自由复制</string>
-    <string name="enhance_long_press_copy_summary">需先开启“去除长按复制”。覆盖评论、动态及简介，提供更灵活的文本选择窗口。</string>
-    <string name="purify_share_title">分享净化</string>
-    <string name="purify_share_summary">移除分享链接中的追踪参数，保留分页与评论定位等必要信息。</string>
     <string name="full_number_format_title">完整数字显示</string>
     <string name="full_number_format_summary">在“我的”和空间页显示完整的播放与统计数字，禁用单位缩写。</string>
-    <string name="unlock_comment_gif_title">评论区 GIF 解锁</string>
-    <string name="unlock_comment_gif_summary">恢复评论区 GIF 缩略图播放，并移除图片右上角的大会员专属角标。</string>
+    <string name="space_fix_title">修复已注销用户主页</string>
+    <string name="space_fix_summary">打开已注销、被封禁或被屏蔽账号的空间页时，使用公开接口补全页面，使其可以正常显示。</string>
 
     <!-- 竪屏視頻 -->
     <string name="story_video_default_launch_title">启动进入竖屏视频</string>
@@ -93,12 +72,7 @@
     <string name="story_video_keep_danmaku_on_comment_summary">打开竖屏视频评论区时不临时隐藏视频弹幕。</string>
     <string name="story_video_component_alpha_title">控件透明度</string>
     <string name="story_video_component_alpha_summary">当前值：%1$d%%。调整视频信息、右侧互动和顶部控件的透明度。</string>
-    <string name="purify_story_video_ad_blocked_count">累计拦截：%1$d</string>
 
-    <string name="copy_access_key_title">复制 AccessKey</string>
-    <string name="copy_access_key_summary">获取并复制当前登录账号的 AccessKey。</string>
-    <string name="copy_access_key_not_found">未获取到 AccessKey，请确保已登录并触发过账号相关请求。</string>
-    <string name="copy_access_key_success">AccessKey 已复制到剪贴板。</string>
 
     <!-- 空降助手分組 -->
     <string name="section_skip_video_ad">空降助手</string>
@@ -142,7 +116,6 @@
     <string name="section_home_recommend_purify">主页推荐</string>
     <string name="section_ui_customize">主页外观</string>
     <string name="section_dynamic_page">动态页</string>
-    <string name="section_playback_purify">播放页</string>
     <string name="section_comment_purify">评论区</string>
     <string name="section_mine_customize">我的页</string>
     <string name="section_story_purify">竖屏视频</string>
@@ -166,6 +139,8 @@
     <string name="startup_block_teenagers_summary">检测并自动关闭青少年模式提醒弹窗。</string>
     <string name="block_update_title">禁止 App 检查更新</string>
     <string name="block_update_summary">拦截应用内更新检查，避免弹出版本更新提示。</string>
+    <string name="block_p2p_title">阻止 P2P / PCDN</string>
+    <string name="block_p2p_summary">禁止客户端把本机作为 P2P / PCDN 节点参与点播与直播的数据分发，避免占用上行带宽。重启哔哩哔哩后生效。</string>
 
     <!-- 主页 -->
     <string name="home_recommend_title_keyword_title">标题关键词屏蔽</string>
@@ -241,6 +216,8 @@
     <string name="sea_unlock_section_cdn">番剧 CDN</string>
     <string name="sea_cdn_info_title">按地区指定 CDN</string>
     <string name="sea_cdn_info_summary">解锁番剧的取流地址可能在你的网络下较慢。为对应地区指定一个 CDN 域名后，会替换该地区番剧主地址的域名；留空则跟随常规视频 CDN 设置。</string>
+    <string name="sea_cdn_auto_title">自动测速选择 CDN 线路</string>
+    <string name="sea_cdn_auto_summary">播放解锁番剧时，实测各 CDN 线路（服务器下发的地址与可互换的 UPOS 镜像）下载速度并选用最快的一条。首次需同步测速，可能延迟起播约 2 秒；之后按历史结果选择并在后台复测。会额外消耗少量流量。已手动指定地区 CDN 的以手动为准。</string>
     <string name="sea_cdn_title_format">%1$s番剧 CDN</string>
     <string name="sea_cdn_follow_summary">跟随常规视频 CDN 设置</string>
     <string name="sea_cdn_hint">例如 cdn.example.com</string>
@@ -311,6 +288,10 @@
     <string name="split_screen_fullscreen_summary">解除分屏模式下，点击全屏按钮提示「暂不支持全屏播放」的限制。</string>
     <string name="disable_background_play_title">强制关闭后台听视频</string>
     <string name="disable_background_play_summary">无论云端同步或其他入口如何设置，锁屏或切到后台后都不再继续播放声音。</string>
+    <string name="allow_mini_play_title">强制解锁小窗播放</string>
+    <string name="allow_mini_play_summary">忽略部分视频或版权方对小窗（PiP）播放的限制，强制允许开启小窗。</string>
+    <string name="play_arc_conf_title">解锁播放器功能权限</string>
+    <string name="play_arc_conf_summary">覆盖播放器下发的 PlayArcConf 限制，强制解锁投屏、后台播放、小窗与听视频按钮权限。</string>
     <string name="playback_fix_media_session_card_summary">修复后台听视频时封面变成模糊纯色、媒体卡片从系统媒体中心消失的问题。</string>
 
     <!-- 關於頁 -->
@@ -336,7 +317,6 @@
     <string name="about_accept_prerelease_title">接收测试版更新</string>
     <string name="about_accept_prerelease_summary">开启后检查更新将包含预发布（pre-release）版本。</string>
     <string name="check_update_dialog_confirm">前往下载</string>
-    <string name="hook_update_available_toast">BBZQ 发现新版本 %1$s，请前往模块设置下载。</string>
     <string name="about_export_config_title">导出配置</string>
     <string name="about_export_config_summary">以 ZIP 打包导出功能开关与手动配置，不包含数据或账户内容。</string>
     <string name="about_import_config_title">导入配置</string>
@@ -344,14 +324,12 @@
     <string name="about_hide_desktop_icon_title">隐藏桌面图标</string>
     <string name="about_hide_desktop_icon_summary">隐藏后可在哔哩哔哩的「设置 → 高级设置」中打开。需先在 LSPosed 中关闭「强制显示桌面图标」。</string>
     <string name="about_hidden_features_title">隐藏功能</string>
-    <string name="about_hidden_features_summary">%1$s 隐藏功能已显示。</string>
     <string name="about_skip_video_ad_switch_title">空降助手功能开关</string>
     <string name="about_skip_video_ad_switch_summary">进入空降助手的主开关与基础说明页。</string>
     <string name="about_skip_video_ad_category_title">空降助手分类设定</string>
     <string name="about_skip_video_ad_category_summary">进入 SponsorBlock 分类选择页。</string>
     <string name="about_access_key_title">获取 AccessKey</string>
     <string name="about_access_key_summary">点击尝试获取当前登录账号的 AccessKey。</string>
-    <string name="hidden_features_entry_title">隐藏功能入口</string>
     <string name="symbol_cache_refresh_title">清除缓存并重新扫描</string>
     <string name="symbol_cache_refresh_no_status">暂无扫描结果。请先启动哔哩哔哩，或点击此项重新扫描。</string>
     <string name="symbol_cache_refresh_no_report">暂无混淆扫描报告。</string>
@@ -361,6 +339,7 @@
     <string name="symbol_cache_refresh_confirm">清除并重扫</string>
     <string name="symbol_cache_refresh_running_toast">正在重新混淆扫描</string>
     <string name="symbol_cache_refresh_submitted_toast">等待重启</string>
+    <string name="symbol_cache_updated_restart_toast">BBZQ 符号缓存已更新，重启哔哩哔哩后完整生效</string>
     <string name="symbol_cache_refresh_launch_host_failed_toast">无法打开 B 站，请手动返回后等待重扫完成</string>
 
     <!-- 對話框 / 吐司 -->
@@ -382,6 +361,13 @@
     <string name="access_key_title">当前 AccessKey</string>
     <string name="access_key_copy_button">复制</string>
     <string name="access_key_copied_toast">已复制到剪贴板</string>
+    <string name="access_key_manual_button">手动填写</string>
+    <string name="access_key_manual_title">手动填写 AccessKey</string>
+    <string name="access_key_manual_hint">请输入 32 位十六进制 AccessKey</string>
+    <string name="access_key_saved_toast">AccessKey 已保存</string>
+    <string name="access_key_cleared_toast">已清除手动 AccessKey</string>
+    <string name="access_key_invalid_toast">格式无效：需为 32 位十六进制字符</string>
+    <string name="access_key_clear_button">清除</string>
     <string name="runtime_environment_ok">确定</string>
     <string name="open_url_failed_toast">无法打开链接</string>
     <string name="skip_mode_dialog_title">%1$s - 跳过</string>
@@ -391,7 +377,9 @@
     <string name="dialog_save">保存</string>
     <string name="list_separator">、</string>
     <string name="free_copy_title">自由复制</string>
-    <string name="free_copy_original_button">复制选择内容</string>
+    <string name="free_copy_confirm_button">复制</string>
+    <string name="free_copy_copied_toast">已复制</string>
+    <string name="free_copy_char_count">%1$d 字</string>
 
     <!-- 评论区 -->
     <string name="comment_disable_title">完全隐藏评论区</string>
@@ -410,6 +398,8 @@
     <string name="comment_no_qoe_summary">屏蔽评论区体验反馈和问卷弹窗。</string>
     <string name="comment_no_operation_title">移除评论区运营推广</string>
     <string name="comment_no_operation_summary">隐藏评论区顶部的运营活动和推广横幅。</string>
+    <string name="unlock_comment_gif_title">评论区 GIF 解锁</string>
+    <string name="unlock_comment_gif_summary">让评论图片的 GIF 缩略图直接播放，并移除图片右上角的大会员专属角标。</string>
     <string name="comment_no_hotspot_title">移除评论区热点讨论</string>
     <string name="comment_no_hotspot_summary">隐藏评论区中穿插的热点讨论卡片。</string>
     <string name="comment_keyword_filter_title">按关键词屏蔽评论</string>
@@ -430,10 +420,15 @@
     <string name="mine_remove_vip_summary">移除“我的”页面中的大会员卡片展示。</string>
     <string name="mine_keep_vip_space_title">保留大会员占位空间</string>
     <string name="mine_keep_vip_space_summary">隐藏大会员入口时保留其占位空间，避免页面跳动。</string>
+    <string name="auto_claim_vip_exp_title">自动领取大会员经验</string>
+    <string name="auto_claim_vip_exp_summary">启动哔哩哔哩时每天自动请求领取一次大会员每日成长经验。</string>
+    <string name="auto_claim_vip_exp_toast">已自动领取今日大会员经验</string>
     <string name="mine_component_hide_title">自定义隐藏我的页组件</string>
     <string name="mine_component_hide_summary">打开“我的”页后，可按项目选择需要隐藏的服务入口。</string>
     <string name="mine_component_title">我的页组件</string>
     <string name="mine_component_unavailable_summary">暂无组件数据。请先打开一次哔哩哔哩“我的”页，再回来设置。</string>
+    <string name="mine_component_whitelist_title">白名单模式</string>
+    <string name="mine_component_whitelist_summary">只保留下方勾选的组件，B 站热更新新增的组件会自动隐藏。</string>
     <string name="mine_component_info_summary">勾选代表保留组件，取消勾选后将隐藏对应入口。</string>
     <string name="mine_component_picker_title">选择要隐藏的组件</string>
     <string name="mine_component_picker_summary">已隐藏 %1$d / %2$d 项</string>
@@ -447,6 +442,9 @@
     <string name="dynamic_remove_city_tab_summary">隐藏动态页里的同城入口。</string>
     <string name="dynamic_remove_school_tab_title">移除校园标签</string>
     <string name="dynamic_remove_school_tab_summary">隐藏动态页里的校园入口。</string>
+    <string name="dynamic_force_old_tab_title">强制旧版标签栏</string>
+    <string name="dynamic_force_old_tab_summary">动态页标签栏强制恢复为旧版顶栏样式；需要重启哔哩哔哩生效。</string>
+    <string name="dynamic_old_video_tab_title">视频</string>
     <string name="playback_transparent_status_bar_title">透明播放器状态栏</string>
     <string name="playback_transparent_status_bar_summary">视频详情页延伸到状态栏并将其设为透明；部分系统仍会显示状态栏图标。</string>
     <string name="playback_portrait_control_title">隐藏播放器竖屏按钮</string>
@@ -475,7 +473,6 @@
     <string name="cdn_audio_independent_summary">直接采用备用 URL，可解决部分视频无声问题</string>
     <string name="custom_cdn_host_dialog_title">选择 CDN 节点</string>
     <string name="custom_cdn_host_custom">输入自定义 Host</string>
-    <string name="custom_cdn_host_input_message">可输入域名（可选端口）；无需包含路径或查询参数。</string>
     <string name="custom_cdn_host_invalid">请输入有效的 CDN Host。</string>
     <string name="custom_cdn_speed_test_title">CDN 节点测速</string>
     <string name="custom_cdn_speed_test_summary">测试各 UPOS 服务器的连接延迟与下载速度，选择最佳节点。</string>
@@ -488,18 +485,12 @@
     <string name="cdn_speed_test_mode_sequential">串行</string>
     <string name="cdn_speed_test_mode_parallel_hint">全部 CDN 同时开始；忽略冷却时间</string>
     <string name="cdn_speed_test_mode_sequential_hint">按顺序依次测速，间隔冷却时间</string>
-    <string name="cdn_speed_test_unit_mib">MiB</string>
-    <string name="cdn_speed_test_unit_sec">秒</string>
     <string name="cdn_speed_test_start">开始测速</string>
     <string name="cdn_speed_test_dialog_title">CDN 节点测速</string>
     <string name="cdn_speed_testing">正在测速中…</string>
     <string name="cdn_speed_test_complete">测速完成</string>
     <string name="cdn_speed_test_applied">已启用 CDN 节点：%1$s</string>
     <string name="cdn_speed_test_ping">%1$d ms</string>
-    <string name="cdn_speed_test_speed">%1$s KB/s</string>
-    <string name="cdn_speed_test_speed_mb">%1$.2f MB/s</string>
-    <string name="cdn_speed_test_timeout">超时</string>
-    <string name="cdn_speed_test_unavailable">不可用</string>
     <string name="cdn_speed_test_close">关闭</string>
     <string name="cdn_speed_test_retest">配置并测速</string>
     <string name="cdn_speed_test_apply_chain">套用为 CDN 链（Top 3）</string>
@@ -514,6 +505,9 @@
     <string name="custom_theme_summary">在 Bilibili 主题列表中加入自定义主色主题；修改后重新进入主题页即可生效。</string>
     <string name="custom_theme_color_title">自制主题颜色</string>
     <string name="custom_theme_color_summary">当前颜色：%1$s</string>
+    <string name="custom_theme_color_follow_system">已跟随系统取色，手动颜色不生效</string>
+    <string name="custom_theme_monet_title">跟随系统取色（莫奈）</string>
+    <string name="custom_theme_monet_summary">用系统壁纸取色（Android 12+）作为自制主题主色。开启后手动颜色不生效；更换壁纸后需重启哔哩哔哩。</string>
     <string name="custom_theme_color_dialog_title">自制主题颜色</string>
     <string name="custom_theme_color_dialog_message">请输入 6 位十六进制颜色，例如 FB7299。</string>
     <string name="custom_theme_color_invalid">请输入有效的 6 位十六进制颜色。</string>
@@ -524,13 +518,13 @@
     <string name="custom_skin_config_empty">尚未导入配置</string>
     <string name="custom_skin_config_loaded">已导入：%1$s</string>
     <string name="custom_skin_config_invalid">配置必须是包含 package_url 的有效主题 JSON。</string>
-    <string name="custom_skin_config_copy">复制</string>
-    <string name="custom_skin_config_copied">主题配置已复制</string>
     <string name="custom_skin_config_import_file">从文件导入</string>
     <string name="custom_font_scale_title">自定义字体大小</string>
     <string name="custom_font_scale_summary">调整应用内页面文字缩放比例，适应不同屏幕与阅读习惯；重启应用生效。</string>
     <string name="custom_font_scale_value_title">字体缩放比例</string>
     <string name="custom_font_scale_value_summary">当前比例：%1$d%%</string>
+    <string name="dialog_blur_background_title">弹窗毛玻璃背景</string>
+    <string name="dialog_blur_background_summary">在支持跨窗口模糊的 Android 12+ 设备上，为弹窗背景开启实时高斯模糊。</string>
     <string name="custom_skin_config_imported">自制主题配置已导入，重启 B 站后套用。</string>
 
     <!-- 播放页下方推荐信息流过滤 -->
@@ -540,7 +534,6 @@
     <string name="video_detail_relate_title_keyword_empty_summary">未设置关键词。点击添加后可按视频标题过滤推荐内容。</string>
     <string name="video_detail_relate_title_keyword_enabled_summary">已设置 %1$d 个关键词：%2$s</string>
     <string name="video_detail_relate_title_keyword_dialog_title">推荐标题关键词屏蔽</string>
-    <string name="video_detail_relate_title_keyword_dialog_message">输入要屏蔽的推荐标题关键词。多个关键词之间可以用回车换行或半角逗号隔开。</string>
     <string name="video_detail_relate_custom_filter_item_title">下方推荐分类屏蔽</string>
     <string name="video_detail_relate_custom_filter_info_summary">勾选代表屏蔽该类型卡片。前往播放页刷新后将在此显示发现的卡片类型。</string>
     <string name="video_detail_relate_unavailable_summary">暂无卡片分类数据。开启开关并进入一次视频播放详情页后，将在此显示发现的卡片类型。</string>
@@ -586,16 +579,18 @@
     <string name="component_pool_custom_summary">开启后在下方逐项勾选需要拦截的资源池，勾选即生效。</string>
     <string name="component_pool_list_title">已发现的资源池</string>
     <string name="component_pool_unavailable_summary">暂无资源池数据。清单由哔哩哔哩按需分批下发，需正常使用一段时间后逐步收集。</string>
-    <string name="framework_gate_title">当前环境不受支持</string>
-    <string name="framework_gate_blocked_message">哔哩增强仅支持在 LSPosed、NPatch、Vector 环境下使用，当前环境不在支持范围内。</string>
     <string name="framework_gate_root_title">需要 Root 权限</string>
-    <string name="framework_gate_root_message">LSPosed 环境需授予哔哩增强 Root 权限后才能使用，请在授权管理（Magisk / KernelSU / APatch）中允许。</string>
+    <string name="framework_gate_root_message">LSPosed 环境需授予 BBZQ Root 权限后才能使用，请在授权管理（Magisk / KernelSU / APatch）中允许。</string>
+    <string name="framework_gate_root_guide_message">LSPosed 环境下，BBZQ 需要 Root 权限。点击「继续」后，请在授权管理（Magisk / KernelSU / APatch）弹出的请求中选择允许；若没有弹出请求，请确认 BBZQ 未被加入排除列表。</string>
+    <string name="framework_gate_continue">继续</string>
     <string name="framework_gate_retry">重试</string>
     <string name="framework_gate_exit">离开</string>
     <string name="component_pool_item_format">%1$s（%2$d 个模块）</string>
 
     <!-- 設定首頁分類 -->
     <string name="home_status_connected">已连接哔哩哔哩 %1$s</string>
+    <string name="home_status_stale">上次连接哔哩哔哩 %1$s（当前安装 %2$s）</string>
+    <string name="settings_standalone_category_hint">请在哔哩哔哩内打开 BBZQ 设置后再编辑此分类</string>
     <string name="home_status_disconnected">尚未连接哔哩哔哩</string>
     <string name="home_status_disconnected_hint">请在哔哩哔哩的「设置 → 高级设置」中进入 BBZQ</string>
     <string name="home_status_account">UID %1$s</string>
@@ -626,7 +621,7 @@
     <string name="category_comment_title">评论区</string>
     <string name="category_comment_summary">关键词 · 用户等级 · 投票 · 关注按钮</string>
     <string name="category_dynamic_title">动态</string>
-    <string name="category_dynamic_summary">首选视频标签 · 同城 / 校园标签</string>
+    <string name="category_dynamic_summary">首选视频标签 · 同城 / 校园 · 关键词屏蔽</string>
     <string name="category_mine_title">我的页</string>
     <string name="category_mine_summary">大会员入口 · 组件隐藏 · 完整数字</string>
     <string name="section_search">搜索</string>
@@ -642,9 +637,49 @@
     <string name="badge_unfinished">未完成</string>
     <string name="badge_experimental">实验</string>
     <string name="settings_language_title">界面语言</string>
-    <string name="settings_language_summary">选择模块界面的显示语言</string>
     <string name="settings_language_auto">跟随系统</string>
     <string name="settings_language_zh_cn">简体中文</string>
     <string name="settings_language_zh_tw">正体中文</string>
     <string name="settings_language_en">English</string>
+
+    <!-- 动态页关键词屏蔽 -->
+    <string name="dynamic_keyword_filter_title">按关键词屏蔽动态</string>
+    <string name="dynamic_keyword_filter_summary">在动态「综合」「视频」及个人动态流中隐藏包含指定关键词的动态（不区分大小写，覆盖正文、转发、标题、作者与商品卡片）。</string>
+    <string name="dynamic_keyword_title">动态屏蔽关键词</string>
+    <string name="dynamic_keyword_empty_summary">未设置关键词。点击添加，多条关键词支持换行或逗号分隔。</string>
+    <string name="dynamic_keyword_summary">已设置 %1$d 个关键词：%2$s</string>
+    <string name="dynamic_keyword_hint">每行一个关键词，或使用逗号 / 顿号 / 分号分隔</string>
+    <string name="dynamic_keyword_dialog_title">编辑动态屏蔽关键词</string>
+
+    <!-- 设置界面交互与状态增强 -->
+    <string name="settings_search_filter_all">全部</string>
+    <string name="settings_search_filter_enabled">仅看已开启 (%1$d)</string>
+    <string name="settings_search_enabled_empty">当前没有已开启的匹配功能</string>
+    <string name="settings_search_enabled_badge">已开启</string>
+    <string name="home_status_enabled_chip">已开启 %1$d 项</string>
+    <string name="home_status_symbol_ok">符号正常</string>
+    <string name="home_status_symbol_issue">符号异常</string>
+    <string name="home_status_symbol_pending">等待扫描</string>
+    <string name="home_category_enabled_count">%1$d</string>
+
+    <!-- 独立启动页（IntroActivity） -->
+    <string name="intro_hero_subtitle">哔哩哔哩功能增强与净化 Xposed 模块</string>
+    <string name="intro_open_bilibili">打开哔哩哔哩</string>
+    <string name="intro_open_bilibili_failed">未找到已安装的哔哩哔哩客户端</string>
+    <string name="intro_check_update">检查更新</string>
+    <string name="intro_open_settings">关于与桌面图标</string>
+    <string name="intro_open_settings_summary">版本信息、隐藏桌面图标与运行环境</string>
+    <string name="intro_guide_hint">完整设置入口：打开哔哩哔哩 → 我的 → 设置 → 高级设置，或长按首页左上角头像。</string>
+    <string name="intro_section_extras">附加模块</string>
+    <string name="intro_section_links">关于与更新渠道</string>
+    <string name="intro_womic_title">WO Mic 解锁</string>
+    <string name="intro_womic_summary">解锁订阅与高级音量、拦截广告，并提供已适配版本说明</string>
+    <string name="intro_readera_title">ReadEra 解锁</string>
+    <string name="intro_readera_summary">解除后台与熄屏朗读限制，去除付费提示</string>
+    <string name="intro_repo_summary">官方发布仓库：HSSkyBoy/BBZQ（后续更新统一从此仓库发布）</string>
+    <string name="intro_repo_notice">官方仓库已统一至 HSSkyBoy/BBZQ，内置检查更新与正式版均在此发布。</string>
+
+    <!-- 风控采集伪装 -->
+    <string name="risk_control_spoof_title">风控采集良民伪装</string>
+    <string name="risk_control_spoof_summary">伪造 com.bilibili.gripper.riskcontrol.RiskCollect 的 36 项设备风险检测（Root / Xposed / Frida / 代理 / VPN / 模拟器等）与风险应用扫描结果，并保留合法 BUVID 校验码上报为正常设备。</string>
 </resources>

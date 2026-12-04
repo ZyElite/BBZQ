@@ -7,9 +7,11 @@ import android.app.Activity
 import android.app.AlertDialog
 import android.content.Context
 import android.content.Intent
+import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.Rect
 import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.RippleDrawable
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
@@ -28,6 +30,15 @@ import android.widget.TextView
 import android.widget.Toast
 import android.window.OnBackInvokedCallback
 import android.window.OnBackInvokedDispatcher
+import io.github.bbzq.prefs.CustomSkinConfigPorter
+import io.github.bbzq.prefs.ReadableModulePreferences
+import io.github.bbzq.ui.AccountWatermarkView
+import io.github.bbzq.ui.LocaleHelper
+import io.github.bbzq.ui.settings.SettingsCategory
+import io.github.bbzq.ui.settings.SettingsContentFactory
+import io.github.bbzq.ui.settings.SettingsSearchDialog
+import io.github.bbzq.ui.settings.SettingsSearchTarget
+import io.github.bbzq.ui.settings.dp
 import java.io.IOException
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -91,7 +102,16 @@ class SettingsActivity : Activity() {
 
         when (RuntimeEnvironmentInfo.frameworkGate(prefs)) {
             RuntimeEnvironmentInfo.FrameworkGate.ALLOWED -> setupContent()
-            RuntimeEnvironmentInfo.FrameworkGate.NEEDS_ROOT -> verifyRootThenSetup()
+            // 尚未验证过 Root 时先说明用途，用户确认后才发起 su 请求。
+            RuntimeEnvironmentInfo.FrameworkGate.NEEDS_ROOT -> if (ModuleSettings.isRootGateVerified(prefs)) {
+                verifyRootThenSetup()
+            } else {
+                showFrameworkGateDialog(
+                    R.string.framework_gate_root_title,
+                    R.string.framework_gate_root_guide_message,
+                    R.string.framework_gate_continue,
+                )
+            }
             RuntimeEnvironmentInfo.FrameworkGate.BLOCKED -> finish()
         }
     }
@@ -101,25 +121,28 @@ class SettingsActivity : Activity() {
             val granted = RootUtils.executeSuCommand("id").isSuccess
             runOnUiThread {
                 if (isFinishing || isDestroyed) return@runOnUiThread
+                prefs.edit().putBoolean(ModuleSettings.KEY_ROOT_GATE_VERIFIED, granted).apply()
                 if (granted) {
                     setupContent()
                 } else {
-                    finish()
+                    showFrameworkGateDialog(
+                        R.string.framework_gate_root_title,
+                        R.string.framework_gate_root_message,
+                        R.string.framework_gate_retry,
+                    )
                 }
             }
         }.start()
     }
 
-    private fun showFrameworkGateDialog(titleRes: Int, messageRes: Int, retry: Boolean) {
-        val builder = AlertDialog.Builder(this)
+    private fun showFrameworkGateDialog(titleRes: Int, messageRes: Int, positiveRes: Int) {
+        AlertDialog.Builder(this)
             .setTitle(titleRes)
             .setMessage(messageRes)
             .setCancelable(false)
+            .setPositiveButton(positiveRes) { _, _ -> verifyRootThenSetup() }
             .setNegativeButton(R.string.framework_gate_exit) { _, _ -> finish() }
-        if (retry) {
-            builder.setPositiveButton(R.string.framework_gate_retry) { _, _ -> verifyRootThenSetup() }
-        }
-        builder.show()
+            .show()
     }
 
     private fun setupContent() {
@@ -350,6 +373,7 @@ class SettingsActivity : Activity() {
             onExportClick = { launchExportConfig() },
             onImportClick = { launchImportConfig() },
             onCustomSkinImportClick = { launchCustomSkinImport() },
+            onOpenEnabledSettings = { showSettingsSearchDialog(initialEnabledOnly = true) },
         )
 
     // ── File Picking / Import / Export ────────────────────────────────────────
@@ -519,7 +543,23 @@ class SettingsActivity : Activity() {
 
     // ── Toolbar ───────────────────────────────────────────────────────────────
 
+    private fun toolbarRipple(rippleBaseColor: Int): RippleDrawable {
+        val rippleColor = Color.argb(
+            0x2C,
+            Color.red(rippleBaseColor),
+            Color.green(rippleBaseColor),
+            Color.blue(rippleBaseColor),
+        )
+        val mask = GradientDrawable().apply {
+            cornerRadius = dp(8).toFloat()
+            setColor(Color.WHITE)
+        }
+        return RippleDrawable(ColorStateList.valueOf(rippleColor), null, mask)
+    }
+
     private fun createToolbar(page: String): LinearLayout {
+        val titleColor = getColor(R.color.title_text)
+        val accentColor = getColor(R.color.accent_pink)
         return LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
@@ -530,10 +570,11 @@ class SettingsActivity : Activity() {
             addView(TextView(this@SettingsActivity).apply {
                 text = "←"
                 textSize = 22f
-                setTextColor(getColor(R.color.title_text))
+                setTextColor(titleColor)
                 isClickable = true
                 isFocusable = true
-                setPadding(0, dp(2), dp(12), dp(2))
+                background = toolbarRipple(titleColor)
+                setPadding(dp(4), dp(2), dp(10), dp(2))
                 visibility = if (pageStack.size > 1) View.VISIBLE else View.GONE
                 setOnClickListener { navigateBack() }
                 backButtonView = this
@@ -542,7 +583,7 @@ class SettingsActivity : Activity() {
             addView(TextView(this@SettingsActivity).apply {
                 text = toolbarTitle(page)
                 textSize = 20f
-                setTextColor(getColor(R.color.title_text))
+                setTextColor(titleColor)
                 layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
                 toolbarTitleView = this
             })
@@ -552,6 +593,7 @@ class SettingsActivity : Activity() {
                 contentDescription = getString(R.string.settings_search_description)
                 isClickable = true
                 isFocusable = true
+                background = toolbarRipple(titleColor)
                 setPadding(dp(8), dp(4), dp(8), dp(4))
                 visibility = if (hostEntry) View.VISIBLE else View.GONE
                 setOnClickListener { showSettingsSearchDialog() }
@@ -561,9 +603,10 @@ class SettingsActivity : Activity() {
                 text = getString(R.string.toolbar_save_and_restart)
                 visibility = if (hostEntry) View.VISIBLE else View.GONE
                 textSize = 15f
-                setTextColor(getColor(R.color.accent_pink))
+                setTextColor(accentColor)
                 isClickable = true
                 isFocusable = true
+                background = toolbarRipple(accentColor)
                 setPadding(dp(8), dp(4), dp(8), dp(4))
                 setOnClickListener {
                     RootUtils.showRestartBilibiliDialog(this@SettingsActivity, prefs)
@@ -573,9 +616,10 @@ class SettingsActivity : Activity() {
             addView(TextView(this@SettingsActivity).apply {
                 text = getString(R.string.settings_done)
                 textSize = 15f
-                setTextColor(getColor(R.color.accent_pink))
+                setTextColor(accentColor)
                 isClickable = true
                 isFocusable = true
+                background = toolbarRipple(accentColor)
                 setPadding(dp(8), dp(4), dp(8), dp(4))
                 setOnClickListener { finish() }
             })
@@ -594,10 +638,11 @@ class SettingsActivity : Activity() {
             ?: getString(R.string.settings_title)
     }
 
-    private fun showSettingsSearchDialog() {
+    private fun showSettingsSearchDialog(initialEnabledOnly: Boolean = false) {
         SettingsSearchDialog.show(
             activity = this,
             targets = globalSearchFactory().collectSearchTargets(),
+            initialEnabledOnly = initialEnabledOnly,
             onPick = ::revealSearchTarget,
         )
     }

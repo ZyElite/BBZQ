@@ -15,6 +15,7 @@ import android.os.Parcel
 import android.os.Process
 import android.os.RemoteException
 import android.util.Log
+import io.github.bbzq.prefs.ModuleRemotePreferences
 import io.github.libxposed.api.XposedInterface
 import java.util.UUID
 import kotlin.concurrent.thread
